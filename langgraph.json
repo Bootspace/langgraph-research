@@ -1,0 +1,9 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "create_analysts": "./src/langgraph_research/create_analysts.py:graph",
+        "answer_question": "./src/langgraph_research/answering_questions.py:question_answer_graph",
+        "research_agent": "./src/langgraph_research/agents.py:graph"
+    },
+    "env":".env"
+}
